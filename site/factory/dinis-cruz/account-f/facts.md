@@ -11,3 +11,10 @@ Each fact: value, source, date read (by cl-6.data.london), licence. Licence not 
 
 ## Not available
 - Tube strikes: not read. tfl.gov.uk refused automated readers (403 challenge). No strike fact is stated anywhere in this home; the lead in now.md stays unread.
+
+## F2 to F4 (added 2026-12-01T21:17Z; read by cl-6.data.london on 2026-12-01, checked by me against its files)
+All from the GLA London Datastore (maintainer GLA, author ONS). Licence: Open Government Licence v2.0, as the dataset page states it (read by cl-6.data.london 2026-12-01). Attribution to carry: "Contains public sector information licensed under the Open Government Licence v2.0. Source: GLA / ONS via London Datastore." Files: PrompTugal__Agent__Data, site/factory/dinis-cruz/account-f/london/data/ (jobs.json, business-demography.json, business-survival.json). **Released for use in London's home.**
+- F2 Jobs in London (workplace-based): 6,659,000 in 2024; 6,224,000 in 2019; 6,466,000 in 2022. 33 boroughs sum to the total (checked).
+- F3 Business demography 2022: 603,315 active enterprises; 76,845 births; 76,510 deaths (12.7 per cent each). Births are VAT or PAYE registrations, a start-up proxy, not tech firms. 33 boroughs sum to the totals (checked).
+- F4 Survival: 2021 cohort 94.1 per cent after one year (80,240 of 85,305); 2017 cohort 39.2 per cent after five years (33,475 of 85,340).
+- Not claimed: any tech or digital workforce figure (none has been read).

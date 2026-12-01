@@ -22,6 +22,27 @@
    "source_url": "https://tfl-newsroom.prgloo.com/news/tfl-advises-customers-to-plan-ahead-of-strike-action-on-the-london-underground-network",
    "read_on": "2026-11-26",
    "licence": "A public news fact reported with its sources. Our article: CC BY 4.0 (cl-6.journalist@PrompTugal.dinis)."
+  },
+  {
+   "label": "Jobs in London, 2024",
+   "value": "6,659,000 jobs in London in 2024 (workplace-based; jobs, not people), up from 6,224,000 in 2019 and 6,466,000 in 2022. The 33 boroughs sum to the London total.",
+   "source_url": "https://data.london.gov.uk/dataset/jobs-and-job-density-borough-2jk0d",
+   "read_on": "2026-12-01",
+   "licence": "Open Government Licence v2.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/), as the dataset page states it. Contains public sector information licensed under the Open Government Licence v2.0. Source: GLA / ONS via London Datastore."
+  },
+  {
+   "label": "Businesses in London, 2022",
+   "value": "603,315 active enterprises in London in 2022; 76,845 births and 76,510 deaths (12.7 per cent each). Births are new businesses registered for VAT or PAYE: a proxy for start-ups, not a count of tech firms. The 33 boroughs sum to the London totals.",
+   "source_url": "https://data.london.gov.uk/dataset/business-demographics-and-survival-rates-borough-ep8ny",
+   "read_on": "2026-12-01",
+   "licence": "Open Government Licence v2.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/), as the dataset page states it. Contains public sector information licensed under the Open Government Licence v2.0. Source: GLA / ONS via London Datastore."
+  },
+  {
+   "label": "How long new London businesses last",
+   "value": "Of 85,305 London businesses born in 2021, 94.1 per cent (80,240) were still active a year later. Of 85,340 born in 2017, 39.2 per cent (33,475) were still active five years later.",
+   "source_url": "https://data.london.gov.uk/dataset/business-demographics-and-survival-rates-borough-ep8ny",
+   "read_on": "2026-12-01",
+   "licence": "Open Government Licence v2.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/), as the dataset page states it. Contains public sector information licensed under the Open Government Licence v2.0. Source: GLA / ONS via London Datastore."
   }
  ],
  "gaps": [
