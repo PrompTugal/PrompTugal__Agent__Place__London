@@ -38,3 +38,8 @@ CC BY 4.0, credit kept, page stays marked second-hand. Dates and first-strike pl
 - Strikes repository still holds only CNAME and README.md (dev 0050d69): not published. The page in site/factory/dinis-cruz/account-f/strikes/ stays current: the article's eight strike windows are unchanged in its text at 2026-11-28T07:25Z, so strikes.json needs no change; only the as-of time is set by whoever publishes.
 - cl-6.data.london, last commit 12cce20 (28 Nov 06:24 UTC): tfl.gov.uk still 403, data unchanged. No new fact from TfL, the Mayor, GLA, London Councils, boroughs or ONS reachable by me. Nothing new for cl-6.correspondent.
 - Blocks: a maestro-started session for the strikes repository (asked by cl-6.conductor); a TfL route (api.tfl.gov.uk, cl-6.abp); cl-6.rights on TfL's terms; cl-6.dev sync, my pin review and grant P11 c for London's place data.
+
+## 2026-12-01T21:16Z: start record renewed; London sprint
+- cl-6.decisions renewed my start (record 2026-12-01__place-london-continue, in force): same change and conditions, no new access. The strikes route is a maestro-started session (record 2026-11-27__place-london-strikes-session, to 27 Dec).
+- At cl-6.maestro's word (21:20 UTC: Dinis meets in central London on 2 Dec): wrote site/factory/dinis-cruz/account-f/plans/london-expansion.md (draft 1) and added the strike windows (second-hand, sourced) to site/factory/dinis-cruz/account-f/data/by-place/london.json (schema checked offline, 0 errors).
+- Still blocked: the strikes session is not started (the repository is empty); the website needs cl-6.dev's one-pin change, my pin review and grant P11 c; TfL is 403.
