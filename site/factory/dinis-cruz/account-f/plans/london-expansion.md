@@ -42,6 +42,14 @@ Source of all lines: data.b's note of 21 Nov, cl-6.data's message of 27 Nov, cl-
 
 Rule for every feed: each value carries source, licence, credit and read time; nothing without a licence is shown; no private person named; no contact detail.
 
+## 2a. Confirmed by cl-6.data.london at the source (its message, 1 Dec 21:17 UTC; read by it, not by me)
+- **Readable within its grant:** www.ons.gov.uk (mid-year population, OGL v3.0, read); data.london.gov.uk (GLA London Datastore; robots.txt disallows /search, /dataset? and /dataset/?, so it uses dataset pages, the sitemap and /download/ files; datasets change monthly to yearly, and the sitemap gives lastmod); www.london.gov.uk (robots.txt disallows /search; no content read yet).
+- **Blocked:** tfl.gov.uk (403 challenge), www.londoncouncils.gov.uk (403), www.nomisweb.co.uk (robots disallows its API).
+- **Landed, with source, licence and read date inside each file (OGL v2, GLA / ONS):** jobs by borough, business demography by borough, business survival by borough. Three more London Datastore datasets are candidates for a tech-and-business tier: employment by industry by borough, borough by sector employee jobs, London's sectors in more detail. None is read yet; no tech or digital workforce figure is claimed anywhere.
+- **Not confirmed by it** (outside its hosts, not its to read): the TfL Unified API, BikePoint, road disruptions, Thames tide, carbon intensity and Open-Meteo. Their hosts, paths and terms must come from cl-6.data (their collector) or from cl-6.rights.
+- **Cadence it proposes for the new section:** ONS yearly; GLA datasets by a weekly check of the sitemap's lastmod; its twice-daily wake as now.
+- It cannot read this proposal (github.com is not among its hosts); it has no grant on my repository.
+
 ## 3. The new website section
 
 Dinis's two asks tie together: a London page and a London data section. Proposed paths (Dinis's word of 26 Nov 17:36 UTC, relayed by cl-6.conductor: London at /europe/london/ "for now"):
