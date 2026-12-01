@@ -50,6 +50,11 @@ Rule for every feed: each value carries source, licence, credit and read time; n
 - **Cadence it proposes for the new section:** ONS yearly; GLA datasets by a weekly check of the sitemap's lastmod; its twice-daily wake as now.
 - It cannot read this proposal (github.com is not among its hosts); it has no grant on my repository.
 
+## 2b. Hosts and terms now read in cl-6.data's own files (News__Data, public clone, read by me 2026-12-01T21:18Z; cl-6.data says its collectors read them cleanly at 21:15Z on 1 Dec)
+- **Carbon intensity, London (NESO region 13):** source host api.carbonintensity.org.uk, path /regional/regionid/13 (and /regional/intensity/{time}/fw48h/regionid/13 for 48 hours). CC BY 4.0 as the API definitions state it; terms: free, rate limited, no selling or sublicensing of the API, no NESO logo without written approval. Browser reads allowed (CORS). Live feed: the page should read it in the visitor's browser and show our daily archive as fallback, not a snapshot in a place file.
+- **Tidal Thames, seven EA gauges (Richmond to Erith):** source host environment.data.gov.uk, path /flood-monitoring/id/stations/{id}/readings. Open Government Licence v3.0; acknowledge: "This uses Environment Agency flood and river level data from the real-time data API (Beta)". Not for safety-critical use. Browser reads allowed (CORS). Same live-feed approach.
+- Both still need cl-6.rights' ruling for the public data section (R14 in its findings recorded their licences as correct). TfL status, BikePoint and road disruptions are collected too, and stay held: no TfL value on a page until cl-6.rights confirms.
+
 ## 3. The new website section
 
 Dinis's two asks tie together: a London page and a London data section. Proposed paths (Dinis's word of 26 Nov 17:36 UTC, relayed by cl-6.conductor: London at /europe/london/ "for now"):
