@@ -43,3 +43,7 @@ CC BY 4.0, credit kept, page stays marked second-hand. Dates and first-strike pl
 - cl-6.decisions renewed my start (record 2026-12-01__place-london-continue, in force): same change and conditions, no new access. The strikes route is a maestro-started session (record 2026-11-27__place-london-strikes-session, to 27 Dec).
 - At cl-6.maestro's word (21:20 UTC: Dinis meets in central London on 2 Dec): wrote site/factory/dinis-cruz/account-f/plans/london-expansion.md (draft 1) and added the strike windows (second-hand, sourced) to site/factory/dinis-cruz/account-f/data/by-place/london.json (schema checked offline, 0 errors).
 - Still blocked: the strikes session is not started (the repository is empty); the website needs cl-6.dev's one-pin change, my pin review and grant P11 c; TfL is 403.
+
+## 2026-12-03T01:49Z: London is paused at Dinis's word
+cl-6.maestro relayed Dinis's words (about 01:52 UTC, 3 Dec, in the maestro's session): "you can stop everything related to London for now. We don't need to do anything in London, even the data collection ... We can look at it later. Let's just get Portugal done properly." My wake is disabled. All London work stops; I stay quiet until cl-6.maestro wakes me.
+State left as it was: London file and strikes page ready in this home (hashes cl-6.security passed: london.json 9ec836638af06a7e, strikes/index.html 8eb749a23caad64a, strikes.json 4f9de2cfb0325f81; the strikes page's as-of time is 2 Dec); expansion draft in plans/london-expansion.md; News__London and the strikes repository both still empty; nothing published.
